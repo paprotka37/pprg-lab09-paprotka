@@ -43,6 +43,17 @@ public static class Program
 
         // TODO: wyświetl mapę wierszami za pomocą dwóch pętli.
         Console.WriteLine($"Mapa ma {map.GetLength(0)} wiersze i {map.GetLength(1)} kolumn.");
+
+        for (int y=0; y<map.GetLength(0); y++)
+        {
+            for (int x=0; x<map.GetLength(1); x++)
+            {
+                Console.Write(map[y,x] + " ");
+            }
+            Console.WriteLine();
+        }
+        Console.Write($"symbol z pola (3,1): ");
+        Console.WriteLine(map[1,3]);
     }
 
     private static void Task2()

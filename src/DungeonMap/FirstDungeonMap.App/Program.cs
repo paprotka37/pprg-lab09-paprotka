@@ -41,7 +41,7 @@ public static class Program
             { '#', '#', '#', '#', '#' }
         };
 
-        // TODO: wyświetl mapę wierszami za pomocą dwóch pętli.
+        // TODO: wyświetl mapę wierszami za pomocą dwóch pętli. (done)
         Console.WriteLine($"Mapa ma {map.GetLength(0)} wiersze i {map.GetLength(1)} kolumn.");
 
         for (int y=0; y<map.GetLength(0); y++)
